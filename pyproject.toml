@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "riichi-mahjong-score"
+version = "0.1.0"
+description = "Riichi Mahjong hand recognition and scoring with optional tile detection"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["mahjong>=2.3,<2.4"]
+
+[project.optional-dependencies]
+gui = ["PySide6-Essentials>=6.8,<7"]
+vision = ["ultralytics>=8.3,<9"]
+
+[project.scripts]
+riichi = "riichi.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["riichi"]
