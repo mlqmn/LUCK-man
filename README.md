@@ -17,11 +17,11 @@ python -m riichi gui
 ```
 
 1. Enter the hand in **Tiles (editable)**, or choose **Upload photo** to open a local image. Crop the photo to one horizontal row of tiles outside declared melds.
-2. For photo detection, install `.[gui,vision]` and choose a compatible trained `.pt` file with **Select weights**. **Detect tiles** fills the tile field in left-to-right order and draws the original detections on the photo. Correct, add, or remove tile codes in the field to update the analysis.
+2. For photo detection, install `.[gui,vision]` and choose the included [`models/riichi-foto.pt`](models/riichi-foto.pt) checkpoint with **Select weights**. Set confidence to `0.30`. **Detect tiles** fills the tile field in left-to-right order and draws the original detections on the photo. Correct, add, or remove tile codes in the field to update the analysis.
 3. For a complete hand, include the claimed tile in the hand, enter its code under **Winning tile**, and choose **Ron (ロン)** or **Tsumo (ツモ)**. Leave this field blank to analyze readiness without a specific claim.
 4. Set the game format and winds under **Game**. Enter dora and other bonuses under **Dora and counters**. Choose Pao and local yaku under **Rules and yaku**. The result updates as you edit. **Analyze hand** recalculates immediately.
 
-A photo can be opened for manual transcription before a trained detector is available. The detector and its checkpoint are used locally.
+The included YOLO11n checkpoint can be used locally without downloading additional model weights. A photo can also be opened for manual transcription.
 
 ## Tile notation
 

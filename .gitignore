@@ -6,9 +6,10 @@ __pycache__/
 build/
 dist/
 /data/
-/models/
+/models/*
 /runs/
 *.pt
+!/models/riichi-foto.pt
 *.cache
 riichi.generated.yaml
 /docs/
